@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">PrakPmob4</string>
+
+    <string-array name="status_pernikahan_array">
+        <item>Belum Menikah</item>
+        <item>Menikah</item>
+        <item>Cerai</item>
+        <item>Janda</item>
+        <item>Duda</item>
+    </string-array>
+</resources>
